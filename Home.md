@@ -1,1 +1,1 @@
-Welcome to the library-website-nuxt wiki!
+Please see the sidebar for an overview of the UCLA Library website development process.
