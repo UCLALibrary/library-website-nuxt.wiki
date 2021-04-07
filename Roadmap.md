@@ -1,10 +1,12 @@
 ## Week 1
 
 ### Design read in
+
 Attendees: Project Leads + Drew
 Agenda: Allowing UCLA team members to become the authority on the design; ensure that components will be built to design
 
 ### Day 1: API / Backend Set up
+
 Attendees: Whomever is managing on UCLA + Project Leads + Drew
 Agenda: Detail read in to familiarize Drew with data sources: CMS, API, and how this information will get structured
 
