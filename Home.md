@@ -1,1 +1,9 @@
-Please see the sidebar for an overview of the UCLA Library website development process.
+## Overview
+
+1. [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap)
+2. [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process)
+
+## Guides
+
+1. https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-build-a-component-for-UCLA-Library
+1. https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-submit-a-component-for-review
