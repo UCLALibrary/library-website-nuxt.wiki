@@ -79,6 +79,7 @@ Some questions to consider and answer for each component:
     - Do you think it should use flexbox or grid? Anything special? I try to think how I’d build it, and explain some thinking around that. Perhaps even give a code example of the hardest part.
     - What type of element should it be? `<nav>, <div>` ?
     - What CSS vars (like gap or color) to use?
+- Does this component need to support any slots? If so, what is the expected use for the slot?
 - Are there any child components that are required to be used? A common one is `<nuxt-child>` but you might have some custom ones needed, like a search box or block used in a grid component. 
 - Use GitHub labels for “easy”, “medium” or “hard” depending on how much effort it would take for the average dev on your team to build. This helps people pick components they have time to tackle.
 
