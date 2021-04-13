@@ -35,11 +35,13 @@ Some things to look for and ask the designer for during the read in:
 
 ## 2. Component request drafts
 
-Then I write a list of components needed, along with their props in the COMPONENTS.md file. This is a draft of the more detailed component requests written later. It’s supposed to help you figure out everything you need and any overlaps in components. 
+Then I write a list of components needed, along with their props in the [COMPONENTS.md](https://github.com/UCLALibrary/library-website-nuxt/blob/main/COMPONENTS.md) file. This is a draft of the more detailed component requests written later. It’s supposed to help you figure out everything you need and any overlaps in components. 
 
 Generally this file looks like this.
 
 ```
+# Components 
+
     - [ ] site-logo
     
     - [ ] block-work
