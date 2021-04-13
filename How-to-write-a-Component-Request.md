@@ -80,7 +80,7 @@ Some questions to consider and answer for each component:
     - What type of element should it be? `<nav>, <div>` ?
     - What CSS vars (like gap or color) to use?
 - Does this component need to support any slots? If so, what is the expected use for the slot?
-- Are there any child components that are required to be used? A common one is `<nuxt-child>` but you might have some custom ones needed, like a search box or block used in a grid component. 
+- Are there any child components that are required to be used? A common one is `<nuxt-link>` but you might have some custom ones needed, like a search box or block used in a grid component. 
 - Use GitHub labels for “easy”, “medium” or “hard” depending on how much effort it would take for the average dev on your team to build. This helps people pick components they have time to tackle.
 
 The repo has a GitHub Issue Template included which will prompt you for the above points too.
