@@ -1,35 +1,35 @@
-## [x] Week 1
+## ✅ Week 1
 
 ### Design read in
 
 * Attendees: Project Leads + Drew
 * Agenda: Allowing UCLA team members to become the authority on the design; ensure that components will be built to design
 
-### [x] Day 1: API / Backend Set up
+### ✅ Day 1: API / Backend Set up
 
 * Attendees: Whomever is managing on UCLA + Project Leads + Drew
 * Agenda: Detail read in to familiarize Drew with data sources: CMS, API, and how this information will get structured
 
-### [x] Day 2: Nuxt Set up & Storybook
+### ✅ Day 2: Nuxt Set up & Storybook
 
 * Attendees: Project lead + Drew
 * Agenda: Drew to set up code base; Add Nuxt / Storybook initial deployment
 
-## [x] Week 2
+## ✅ Week 2
 
-### [x] Day 1: Draft Component Breakdown (Tues)
+### ✅ Day 1: Draft Component Breakdown (Tues)
 
 * Attendees: Project Leads + Drew
 * Agenda: Drew to instruct UCLA team on componetizing the website; handing over process to UCLA team
 
-### [x] Day 2: Component review (Thurs / Fri)
+### ✅ Day 2: Component review (Thurs / Fri)
 
 * Attendees: Project leads + Drew
 * Agenda: Reviewing component progress and answering questions
 
 ## [ ] Week 3
 
-### [x] Day 1: Creating Proper Component Requests (Tues)
+### ✅ Day 1: Creating Proper Component Requests (Tues)
 
 * Attendees: Project Leads + Drew
 * Agenda: Formalizing the creation of component requests
