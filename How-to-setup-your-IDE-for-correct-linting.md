@@ -17,6 +17,7 @@ The 4 `devDependencies` installed in the package are "eslint", "eslint-plugin-vu
 1. Delete the `.vscode` file from your repo
 2. Install the [Prettier-ESlint](https://marketplace.visualstudio.com/items?itemName=rvest.vs-code-prettier-eslint) extension
 3. Install the [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur) extension
+4. Install Vue Dev tools for your browser.
 
 ### Set Prettier-ESLint as the default formatter
 1. Open a component such as `ExampleComponent.vue` and CMD + Shift + P to open the command palette
