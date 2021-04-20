@@ -24,3 +24,5 @@ If you want to use an SVG in your CSS file, you can do it like below. Note you d
     background-image: url(~/assets/svg/logo-ucla.svg?url);
 }
 ```
+
+The included `ExampleComponent` shows how to use an SVG too.
