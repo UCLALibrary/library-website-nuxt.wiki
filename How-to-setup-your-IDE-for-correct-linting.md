@@ -11,7 +11,7 @@ In your code editor, you'll want to install a Prettier Eslint plugin and "Format
 The 4 `devDependencies` installed in the package are "eslint", "eslint-plugin-vue", "prettier" and "prettier-eslint". The "prettier" plugin is not required as most editor plugins will use a default version they ship with, although we have more control over the version of Prettier if we include it in the package file, so we include it to be safe. It also means it would run the same server side or client side if you do that as part of CI. "prettier-eslint" is used to integrate "prettier" and "eslint" together, and get them running one after the other.
 
 
-## Instructions for how to get VS Code, with Prettier-EsLint installed, Vetur installed. 
+## Instructions for VS Code
 
 ### Plugins
 1. Delete the `.vscode` file from your repo
