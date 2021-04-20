@@ -17,5 +17,6 @@
 
 ## Set JS formatter within Vetur
 1. Go to Code > Preferences > Settings
-2. Under Extensions, select `Prettier ESLint` Formatter > Default Formatter: JS
+2. Under Extensions, select Vetur
+3. Set Formatter > Default Formatter: JS as `Prettier ESLint`
 
