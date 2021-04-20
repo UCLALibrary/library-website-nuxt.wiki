@@ -2,8 +2,12 @@ The project includes an [SVG as component loader](https://vue-svg-loader.js.org/
 
 ```
 // In script
-import SvgLogoUcla from "~/assets/svg/logo-ucla" // By default, this is optimized with a package called SVGO
-import SvgLogoUclaRaw from "~/assets/svg/logo-ucla?raw" // Note the ?raw. This will not be optimized.
+
+// By default, this is optimized with a package called SVGO
+import SvgLogoUcla from "~/assets/svg/logo-ucla" 
+
+// Note the ?raw. This will not be optimized.
+import SvgLogoUclaRaw from "~/assets/svg/logo-ucla?raw" 
 
 export default {
     components: {
