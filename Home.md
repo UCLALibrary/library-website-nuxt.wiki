@@ -8,3 +8,4 @@
 1. [How to write a Component Request](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-write-a-Component-Request)
 1. [How to build a component for UCLA Library](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-build-a-component-for-UCLA-Library)
 1. [How to submit a component for review](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-submit-a-component-for-review)
+1. [How to setup your IDE for correct linting](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-setup-your-IDE-for-correct-linting)
