@@ -19,6 +19,6 @@
 
 ## Useful tools
 
-1. [Flexy Boxes](https://the-echoplex.net/flexyboxes/).
-1. [Clippy Path](https://bennettfeely.com/clippy/).
-1. [Demystifing Nth-Child in CSS](http://www.nealgrosskopf.com/tech/resources/80/).
+1. [Flexy Boxes](https://the-echoplex.net/flexyboxes/)
+1. [Clippy Path](https://bennettfeely.com/clippy/)
+1. [Demystifing Nth-Child in CSS](http://www.nealgrosskopf.com/tech/resources/80/)
