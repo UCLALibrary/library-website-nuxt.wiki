@@ -3,6 +3,11 @@
 1. [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap)
 1. [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process)
 
+## Assets
+
+1. [UCLA YouTube Channels](https://www.youtube.com/playlist?list=PLD6zTMdoCybJKdTBgm0UesCY_sTMOSOAn)
+1. [Designs](https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=0%3A1)
+
 ## Guides
 
 1. [How to write a Component Request](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-write-a-Component-Request)
