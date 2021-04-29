@@ -24,3 +24,4 @@
 1. [Clippy Path](https://bennettfeely.com/clippy/)
 1. [Demystifing Nth-Child in CSS](http://www.nealgrosskopf.com/tech/resources/80/)
 1. [Can I Use](https://caniuse.com)
+1. [language-vue for Atom](https://atom.io/packages/language-vue)
