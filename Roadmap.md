@@ -27,26 +27,26 @@
 * Attendees: Project leads + Drew
 * Agenda: Reviewing component progress and answering questions
 
-## ⬜ Week 3
+## ✅ Week 3
 
 ### ✅ Day 1: Creating Proper Component Requests (Tues)
 
 * Attendees: Project Leads + Drew
 * Agenda: Formalizing the creation of component requests
 
-### ⬜ Day 2: Reviewing Component Requests (Thurs / Fri)
+### ✅ Day 2: Reviewing Component Requests (Thurs / Fri)
 
 * Attendees: Project leads + Drew
 * Agenda: Formalizing the creation of component requests
 
-## ⬜ Week 4
+## ✅ Week 4
 
-### ⬜ Day 1: Team Component Building
+### ✅ Day 1: Team Component Building
 
 * Attendees: Entire Team (Project Leads + Front end team)
 * Agenda: Drew to instruct entire team on building components in Storybook
 
-### ⬜ Day 2: Oversight support & Quality checks
+### ✅ Day 2: Oversight support & Quality checks
 
 * Agenda: Drew to make himself available for any questions that come up during component builds
 
