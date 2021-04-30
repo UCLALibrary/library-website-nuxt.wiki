@@ -34,5 +34,4 @@ The included `ExampleComponent` shows how to use an SVG too.
 ## Exporting SVG from Adobe Illustrator
 
 The settings you should use are:
-
 <img width="588" alt="Screen Shot 2021-04-30 at 12 50 47 AM" src="https://user-images.githubusercontent.com/475015/116638542-d9c11480-a966-11eb-878b-9c1ffdb739d9.png">
