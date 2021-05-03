@@ -8,6 +8,7 @@
 1. [Viget Q & A Document](https://docs.google.com/document/d/1Oeas8l5lsykkf5H5ch-mVlgx8X3TYQ6VtK8rZ401X2U/edit?ts=607f1229)
 1. [UCLA YouTube Channels](https://www.youtube.com/playlist?list=PLD6zTMdoCybJKdTBgm0UesCY_sTMOSOAn)
 1. [Designs](https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=0%3A1)
+1. [Designs - UCLA copy](https://www.figma.com/files/project/29732695/Website-Redesign?fuid=959891912389036792)
 
 ## Guides
 
