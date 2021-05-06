@@ -1,3 +1,5 @@
+# Phase 1 - 2 days a week
+
 ## ✅ Week 1
 
 ### Design read in
@@ -44,38 +46,46 @@
 ### ✅ Day 1: Team Component Building
 
 * Attendees: Entire Team (Project Leads + Front end team)
-* Agenda: Drew to instruct entire team on building components in Storybook
+* Agenda: Drew doing code reviews of team's PRs
 
-### ✅ Day 2: Oversight support & Quality checks
+### ✅ Day 2: Home page assembly 
 
-* Agenda: Drew to make himself available for any questions that come up during component builds
+* Agenda: Drew to code review PRs, and start page assembly of home page and global elements. 
+
+# Phase 2 - 1 day a week
 
 ## ⬜ Week 5
 
-### ⬜ Day 1 & 2: Component Building
+May 6th, Moved to 1 day a week for 8 weeks today.
+
+### ⬜ Day 1: Code reviews of opens PRs
 
 * Attendees: Entire Team
 
 ## ⬜ Week 6
 
-### ⬜ Day 1 & 2: Assembly instruction
-
-* Attendees: Project Leads + Drew
-* Agenda: Teach leads on how to assemble components
+### ⬜ Day 1: Review completed Component list 
 
 ## ⬜ Week 7 
 
-### ⬜ Day 1 & 2: Component support
-
-* Attendees: Entire Team
+### ⬜ Day 1: Review completed Component list 
 
 ## ⬜ Week 8
 
-### ⬜ Day 1: Component support
+### ⬜ Day 1: ?
 
-* Attendees: Entire Team
+## ⬜ Week 9
 
-### ⬜ Day 2: Project review + Project Guidance
+### ⬜ Day 1: ?
 
-* Attendees: Project Leads + Drew
-* Agenda: Review progress and plan for roadmap moving forward
+## ⬜ Week 10
+
+### ⬜ Day 1: ?
+
+## ⬜ Week 11
+
+### ⬜ Day 1: ?
+
+## ⬜ Week 12
+
+### ⬜ Day 1: ?
