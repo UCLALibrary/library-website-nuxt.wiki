@@ -54,38 +54,36 @@
 
 # Phase 2 - 1 day a week
 
-## ⬜ Week 5
+## ✅ Week 5: Code reviews of open PRs
 
 May 6th, Moved to 1 day a week for 8 weeks today.
 
-### ⬜ Day 1: Code reviews of opens PRs
-
 * Attendees: Entire Team
 
-## ⬜ Week 6
+## ⬜ Week 6: Review Component list of next section, finish home page assembly.
 
-### ⬜ Day 1: Review completed Component list 
+* Attendees: Project Leads
 
-## ⬜ Week 7 
+## ⬜ Week 7: Review completed Component Requests  
 
-### ⬜ Day 1: Review completed Component list 
+* Attendees: Project Leads
 
-## ⬜ Week 8
+## ⬜ Week 8: Code reviews
 
-### ⬜ Day 1: ?
+* Attendees: Entire team
 
-## ⬜ Week 9
+## ⬜ Week 9: Code reviews
 
-### ⬜ Day 1: ?
+* Attendees: Entire team
 
-## ⬜ Week 10
+## ⬜ Week 10: Site Assembly 
 
-### ⬜ Day 1: ?
+* Attendees: Project Leads
 
-## ⬜ Week 11
+## ⬜ Week 11: Finish remaining Component Requests  
 
-### ⬜ Day 1: ?
+* Attendees: Project Leads
 
-## ⬜ Week 12
+## ⬜ Week 12: Code reviews & Site Assembly 
 
-### ⬜ Day 1: ?
+* Attendees: Entire team
