@@ -18,6 +18,7 @@
 1. [How to setup your IDE for correct linting](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-setup-your-IDE-for-correct-linting)
 1. [How to use SVG's in a component](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-use-SVG's-in-a-component)
 1. [Funkhaus Best Practicies](https://github.com/funkhaus/best-practices) and [a presentation about them](https://docs.google.com/presentation/d/1xMqvylzoIwpEgwFEpXI8it_HGo7BUGrt8h65E0nvEQo/edit#slide=id.p)
+1. [Using controls in storybook](https://github.com/UCLALibrary/library-website-nuxt/wiki/Using--controls-in-storybook)
 
 ## Useful tools
 
