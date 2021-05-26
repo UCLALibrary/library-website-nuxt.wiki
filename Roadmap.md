@@ -60,9 +60,9 @@ May 6th, Moved to 1 day a week for 8 weeks today.
 
 * Attendees: Entire Team
 
-## ⬜ Week 6: Review Component list of next section, finish home page assembly.
+## ✅ Week 6: Review Component list of next section, more code reviews.
 
-* Attendees: Project Leads
+* Originally was schedule for May 13th. Was spiked due to Funkhaus Webby award sprint. Was instead done on May 20th. Attendees: Project Leads
 
 ## ⬜ Week 7: Review completed Component Requests  
 
