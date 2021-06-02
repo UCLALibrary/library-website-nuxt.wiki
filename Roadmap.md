@@ -66,15 +66,15 @@ May 6th, Moved to 1 day a week for 8 weeks today.
 
 ## ⬜ Week 7: Review completed Component Requests  
 
-* Originally was schedule for May 27th, but rescheduled because Josh requested by Slack. Attendees: Project Leads.
+* Originally was scheduled for May 27th, but rescheduled because Josh requested by Slack. Attendees: Project Leads.
 
 ## ⬜ Week 8: Code reviews
 
-* Attendees: Entire team
+* Originally was scheduled for June 10th, but rescheduled because Drew was on vacation. Attendees: Entire team.
 
 ## ⬜ Week 9: Code reviews
 
-* Attendees: Entire team
+* Team requested hard stop at 5pm, so this is the first day doing 10am to 5pm. Will save unused 1 hours at end of day to be used as a bonus day at end of engagement. Attendees: Entire team
 
 ## ⬜ Week 10: Site Assembly 
 
@@ -87,3 +87,11 @@ May 6th, Moved to 1 day a week for 8 weeks today.
 ## ⬜ Week 12: Code reviews & Site Assembly 
 
 * Attendees: Entire team
+
+## ⬜ Week 13: Code reviews & Site Assembly 
+
+* An extra day as Drew had skipped a week early for Webby award work.
+
+## ⬜ Week 14: Code reviews & Site Assembly 
+
+* An bonus day to use up all remaining 1 hour chunks from previous weeks. 6 hours if we stayed on plan.
