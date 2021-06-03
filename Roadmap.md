@@ -64,9 +64,11 @@ May 6th, Moved to 1 day a week for 8 weeks today.
 
 * Originally was schedule for May 13th. Was rescheduled due to Funkhaus Webby award sprint. Was instead done on May 20th. Attendees: Project Leads
 
-## ⬜ Week 7: Review completed Component Requests  
+## ✅ Week 7: Review completed Component Requests  
 
 * Originally was scheduled for May 27th, but rescheduled because Josh requested by Slack. Attendees: Project Leads.
+
+Finished home page with mock data!
 
 ## ⬜ Week 8: Code reviews
 
