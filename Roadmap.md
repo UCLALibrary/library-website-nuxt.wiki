@@ -70,13 +70,15 @@ May 6th, Moved to 1 day a week for 8 weeks today.
 
 Finished home page with mock data!
 
-## ⬜ Week 8: Code reviews
+## ✅ Week 8: Code reviews
 
-* Originally was scheduled for June 10th, but rescheduled because Drew was on vacation. Attendees: Entire team.
+* Originally was scheduled for June 10th, but rescheduled to June 17th because Drew was on vacation. Attendees: Entire team.
 
-## ⬜ Week 9: Code reviews
+## ✅ Week 9: Code reviews
 
 * Team requested hard stop at 5pm, so this is the first day doing 10am to 5pm. Will save unused 1 hours at end of day to be used as a bonus day at end of engagement. Attendees: Entire team
+
+* Wired up Events page Libcal queries today!
 
 ## ⬜ Week 10: Site Assembly 
 
