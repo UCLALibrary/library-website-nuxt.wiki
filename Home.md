@@ -9,7 +9,7 @@
 1. [UCLA YouTube Channels](https://www.youtube.com/playlist?list=PLD6zTMdoCybJKdTBgm0UesCY_sTMOSOAn)
 1. [Designs](https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=0%3A1)
 1. [Designs - UCLA copy](https://www.figma.com/files/project/29732695/Website-Redesign?fuid=959891912389036792)
-1. [AirTable Site Docs] - https://airtable.com/tblodTBc0zXg9jWtE/viwRGb2lcTCamVWoL
+1. [AirTable Site Docs](https://airtable.com/tblodTBc0zXg9jWtE/viwRGb2lcTCamVWoL)
 
 ## Guides
 
