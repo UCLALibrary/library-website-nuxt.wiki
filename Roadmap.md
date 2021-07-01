@@ -80,7 +80,9 @@ Finished home page with mock data!
 
 * Wired up Events page Libcal queries today!
 
-## ⬜ Week 10: Site Assembly 
+## ✅ Week 10: Site Assembly 
+
+* Connected to Craft via GraphQL Request.
 
 * Attendees: Project Leads
 
