@@ -86,9 +86,9 @@ Finished home page with mock data!
 
 * Attendees: Project Leads
 
-## ⬜ Week 11: Finish remaining Component Requests  
+## ✅ Week 11: Finish remaining Component Requests  
 
-* Attendees: Project Leads
+* Code review of staff pages, more work on Search Generic component. Attendees: Everyone.
 
 ## ⬜ Week 12: Code reviews & Site Assembly 
 
