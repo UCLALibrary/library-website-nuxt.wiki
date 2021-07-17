@@ -100,4 +100,4 @@ Finished home page with mock data!
 
 ## ⬜ Week 14: Code reviews & Site Assembly 
 
-* An bonus day to use up all remaining 1 hour chunks from previous weeks. 6 hours if we stayed on plan.
+* A bonus day to use up all remaining 1 hour chunks from previous weeks. 6 hours if we stayed on plan.
