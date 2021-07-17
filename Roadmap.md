@@ -90,9 +90,9 @@ Finished home page with mock data!
 
 * Code review of staff pages, more work on Search Generic component. Attendees: Everyone.
 
-## ⬜ Week 12: Code reviews & Site Assembly 
+## ✅ Week 12: Code reviews & Site Assembly 
 
-* Attendees: Entire team
+* Attendees: Entire team. Got FlexibleBlocks working. Got HeaderSticky working.
 
 ## ⬜ Week 13: Code reviews & Site Assembly 
 
