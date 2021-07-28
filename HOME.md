@@ -3,7 +3,9 @@
 1. [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap)
 1. [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process)
 
-## [Components]()
+## [Components](https://github.com/UCLALibrary/library-website-nuxt/wiki/COMPONENTS)
+A list of all the components that need to be made for the site
+
 ## Assets
 
 1. [Viget Q & A Document](https://docs.google.com/document/d/1Oeas8l5lsykkf5H5ch-mVlgx8X3TYQ6VtK8rZ401X2U/edit?ts=607f1229)
