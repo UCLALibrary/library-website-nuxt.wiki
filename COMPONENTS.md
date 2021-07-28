@@ -64,6 +64,8 @@ TODO List of needed components for this website.
 
 </details>
 
+---
+
 ## Home page
 
 <details><summary>Home page Components</summary>
@@ -129,6 +131,8 @@ TODO List of needed components for this website.
 
 </details>
 
+---
+
 ## Search
 -   **note**: each page will have its own list of filters available - from craft - content-types
 
@@ -185,6 +189,8 @@ example:
 
 </details>
 
+---
+
 ## Mobile Versions
 
 Mobile nav/menus combine the Primary and Secondary navs
@@ -199,6 +205,8 @@ data() {
     secondary: [{text, url, target}] ,
 }
 ```
+
+---
 
 ## Exhibits & Upcoming Events Index Page
 
@@ -257,6 +265,8 @@ data() {
     -   previousTo
 
 </details>
+
+---
 
 ## Exhibits Detail Long Form Page
 
@@ -373,6 +383,8 @@ components here
 -   BlockStaffProfile
 
 </details>
+
+---
 
 # Gallery Variants
 
