@@ -515,7 +515,7 @@ If Hero Image exists, use BannerFeatured component else SimpleBanner
 
 <details><summary>Components</summary>
 
--   [ ] Header/Searchbar
+-   [x] Masthead / Secondary
 
 -   [ ] Cards
     - title
