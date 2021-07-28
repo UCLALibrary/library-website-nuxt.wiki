@@ -2,7 +2,9 @@
 
 TODO List of needed components for this website.
 
-## <details><summary>GLOBAL</summary>
+## GLOBAL
+
+<details><summary>Global Components</summary>
 
 -   [x] ResponsiveImage
 
