@@ -430,11 +430,20 @@ Child-headers are:
 
 ## Location and Hours Listing Page
 
-<details><summary>Location and Hours Listing page Components</summary>
+<details><summary>COMPONENTS</summary>
+
+-   [ ] Header/Searchbar
+
+-   [ ] Cards
+    - title
+    - hours
+    - description
+-   [ ] Map
+
+</details>
 
 <details><summary>NOTES</summary>
-
-**notes:**   
+ 
 https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/62a9df68
 - When: The User hovers over the card
 - Then: The mark on the map changes color
@@ -452,16 +461,6 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 ---
 
 - The Map could use existing map which uses https://leafletjs.com/ or create it specifically for this page
-
-</details>
-
--   [ ] Header/Searchbar
-
--   [ ] Cards
-    - title
-    - hours
-    - description
--   [ ] Map
 
 </details>
 
