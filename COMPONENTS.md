@@ -551,7 +551,7 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 ## Location and Hours Listing Page
 
-<details><summary>Location and Hours Listing page Components</summary>
+<details><summary>COMPONENTS</summary>
 
 -   [ ] Header/Searchbar
 
@@ -561,4 +561,63 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
     - description
 -   [ ] Map
 
+</details>
+
+<details><summary>NOTES</summary>
+ 
+https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/62a9df68
+- When: The User hovers over the card
+- Then: The mark on the map changes color
+
+---
+
+- When: The User scrolls down the page
+- Then: The cards scroll under the stickyHeader
+- And: The map stays in the same place
+
+---
+
+- Lists the Libraries (main and affiliated) in alphabetical order
+
+---
+
+- The Map could use existing map which uses https://leafletjs.com/ or create it specifically for this page
+
+</details>
+
+---
+
+## Location Interstitial Detail Page
+
+<details><summary>Location and Hours Listing page Components</summary>
+
+-   [ ] StickyNav with Link & Search
+-   [ ] LongCard
+    - image
+    - arrowsvg
+    - title
+    - description
+    - links ()
+    - hours
+    - amenities
+    - button (links to real Location Detail page)
+-   [ ] Map
+
+</details>
+
+<details><summary>NOTES</summary>
+
+- /locations
+- CMS - Craft
+- Users can go back to the list with a arrow shaped link at top left of the card
+- Optional
+    - Library photo
+    - Browse spaces link - (associated spaces)
+    - Amenities
+- Required
+    - Description
+    - Get directions/contact us link
+    - Hours
+    - Button to library detail page
+        - For affiliate libraries, this is an external link to the actual site
 </details>
