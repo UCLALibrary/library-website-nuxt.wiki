@@ -4,6 +4,8 @@ TODO List of needed components for this website.
 
 ## Global
 
+<details><summary>GLOBAL</summary>
+
 -   [x] ResponsiveImage
 
 -   [x] ButtonMore
@@ -59,6 +61,8 @@ TODO List of needed components for this website.
 -   [x] SiteNotificationAlert
     -   title
     -   text
+
+</details>
 
 ## Home
 
