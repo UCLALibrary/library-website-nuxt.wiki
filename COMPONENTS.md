@@ -432,11 +432,16 @@ Child-headers are:
 
 <details><summary>Location and Hours Listing page Components</summary>
 
+**note:** 
+When: The User hovers over the card
+Then: The mark on the map changes color
+
 -   [ ] Header/Searchbar
+
 -   [ ] Cards
     - title
     - hours
     - description
--   [ ] Map 
+-   [ ] Map (https://leafletjs.com/)
 
 </details>
