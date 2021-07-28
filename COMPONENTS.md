@@ -134,9 +134,10 @@ TODO List of needed components for this website.
 ---
 
 ## Search
--   **note**: each page will have its own list of filters available - from craft - content-types
 
 <details><summary>Search Components</summary>
+
+-   **note**: each page will have its own list of filters available - from craft - content-types
 
 -   [x] SearchHome
 
@@ -193,6 +194,8 @@ example:
 
 ## Mobile Versions
 
+<details><summary>Mobile Version of Components</summary>
+
 Mobile nav/menus combine the Primary and Secondary navs
 
 hard code menu items using `data()`
@@ -205,6 +208,8 @@ data() {
     secondary: [{text, url, target}] ,
 }
 ```
+
+</details>
 
 ---
 
@@ -350,13 +355,13 @@ note: 2 sizes full width & half page
 
 ## Article Detail Page
 
+<details><summary>Article Detail page Components</summary>
+
 According to the data model, `Articles` will be used in "A blog post or other timely story from the UCLA library"
 
 **context**: this is the only part of the data model in our CraftCMS that is close to being done (pending) approval
 
 We can look at those designs and focus on making component request issues for the relevant components
-
-<details><summary>Article Detail page Components</summary>
 
 components here
 
