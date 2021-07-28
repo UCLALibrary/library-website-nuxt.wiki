@@ -282,12 +282,19 @@ data() {
     -   hasButton (set this to false)
     -   add new stories
 
--   [ ] BlockDetail
-
-    -   title
-    -   text (It might have p tag, figure with img and caption, blockquote with span for author)
-    -   footNotes (is optional and Array of Strings)
-    -   DividerGeneral component if the footNotes exists.
+-   Flexible Page Blocks
+    -   RickText
+    -   RichTextWithMedia
+    -   PullQuote
+    -   MediaGallery
+        -  Can be closed gallery with full width or half width, is the width added in craft or should be determined on the page level, or just a open gallery with section heading like sample manuscript pages on the mid length page.
+    -   VideoContentWidth
+        One Video full width, with play button on the side?
+        On the mid length page there is manuscript with one video after the richtext which has the play button in the middle is this a flexible page block or regular component
+    -   ImageContentWidth
+    -   AudioContentWidth
+    -   CTABlockcontentwidth
+    -   etc
 
 -   [ ] SectionGallery
 
@@ -373,11 +380,11 @@ We can look at those designs and focus on making component request issues for th
 
 <details><summary>Staff Directory Listing page Components</summary>
 
--   [ ] BlockStaffMeta
+-   [x] BlockStaffMeta
     - 
--   [ ] BlockStaffList
+-   [x] BlockStaffList
     -
--   [ ] SectionStaffList
+-   [x] SectionStaffList
     -
 
 </details>
@@ -388,7 +395,7 @@ We can look at those designs and focus on making component request issues for th
 
 <details><summary>Staff Directory Detail page Components</summary>
 
--   [ ] BlockStaffProfile
+-   [x] BlockStaffProfile
 
 </details>
 
@@ -425,6 +432,82 @@ Child-headers are:
 -   [ ] HeaderChildDates
 
 </details>
+
+---
+
+## Event Series Detail Page
+
+<details>
+<summary>Components</summary>
+
+This uses the BannerFeatured component
+
+-   Flexible Page Blocks
+    -   [ ] Rich text
+    -   [ ] Rich text with media
+    -   [ ] Media Gallery // Selected Trailers
+    -   [ ] Divider
+    -   [ ] Pull quote
+    -   [ ] Image - Content Width, // Individual event in this series with clipped box on the left which has the event date.
+    -   etc
+
+<summary>Notes</summary>
+
+    Questions
+    1. which of the flexible page blocks will give the data for More upcoming events and events in this series, or are these flexible page blocks?
+
+-   [ ] BlockEventCard
+    -   event type
+    -   title
+    -   image
+    -   Date
+    -   Time
+
+-   [ ] SectionEventsGrid // More upcoming events Section
+    https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=1101%3A46937
+    - items[{...BlockEventCard},{...BlockEventCard}]
+    
+-   [ ] SectionEventsList // Events in this series Section
+    https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=1101%3A45265
+    - items[{...BlockEventCard},{...BlockEventCard}]
+
+-  [ ] ViewMore 
+    - plus icon svg 
+    - ?
+
+</details>
+
+---
+
+## Event Detail Page
+
+<detail>
+<summary>Components</summary>
+
+If Hero Image exists, use BannerFeatured component else SimpleBanner
+
+-   [ ]  SimpleBanner
+    -   Title
+    -   Date
+    -   Start Time
+    -   Event type
+    -   End Time, 
+    -   Address,
+    -   Button/URL, 
+    -   Associated Location(s),
+    -   svg half molecule
+
+-   [ ]  SectionEventsHighlght // Related Events or Event Series// Shown on Exhibit Detail short form Page and Event Detailed page
+    https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=1001%3A46025
+
+    - items[{...BlockEventCard},{...BlockEventCard}]
+
+-   Flexible Page Blocks
+    -   Rich Text
+    -   Rich Text with Media
+    -   etc
+
+</detail>
 
 ---
 
