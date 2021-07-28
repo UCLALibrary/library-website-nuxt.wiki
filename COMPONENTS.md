@@ -513,7 +513,7 @@ If Hero Image exists, use BannerFeatured component else SimpleBanner
 
 ## Location and Hours Listing Page
 
-<details><summary>COMPONENTS</summary>
+<details><summary>Components</summary>
 
 -   [ ] Header/Searchbar
 
@@ -525,7 +525,7 @@ If Hero Image exists, use BannerFeatured component else SimpleBanner
 
 </details>
 
-<details><summary>NOTES</summary>
+<details><summary>Notes</summary>
  
 https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/62a9df68
 - When: The User hovers over the card
@@ -551,7 +551,7 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 ## Location and Hours Listing Page
 
-<details><summary>COMPONENTS</summary>
+<details><summary>Components</summary>
 
 -   [ ] Header/Searchbar
 
@@ -563,7 +563,7 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 </details>
 
-<details><summary>NOTES</summary>
+<details><summary>Notes</summary>
  
 https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/62a9df68
 - When: The User hovers over the card
@@ -589,7 +589,7 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 ## Location Interstitial Detail Page
 
-<details><summary>Location and Hours Listing page Components</summary>
+<details><summary>Components</summary>
 
 -   [ ] StickyNav with Link & Search
 -   [ ] LongCard
@@ -605,7 +605,7 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 </details>
 
-<details><summary>NOTES</summary>
+<details><summary>Notes</summary>
 
 - /locations
 - CMS - Craft
