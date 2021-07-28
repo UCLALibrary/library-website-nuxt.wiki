@@ -369,7 +369,7 @@ components here
 
 ---
 
-# Staff Directory Listing Page
+## Staff Directory Listing Page
 
 <details><summary>Staff Directory Listing page Components</summary>
 
@@ -381,7 +381,7 @@ components here
 
 ---
 
-# Staff Directory Detail
+## Staff Directory Detail
 
 <details><summary>Staff Directory Detail page Components</summary>
 
@@ -391,7 +391,7 @@ components here
 
 ---
 
-# Gallery Variants
+## Gallery Variants
 
 <details><summary>Gallery Components</summary>
 
@@ -399,11 +399,8 @@ components here
 -   BlockGallery
 -   GalleryGrid
 -   GalleryItem
-
 -   SectionGallery
-
 -   ModalGallery
-
 -   PlayerVideo
 -   PlayerAudio
 
@@ -411,7 +408,7 @@ components here
 
 ---
 
-# Sticky Header
+## Sticky Header
 
 <details><summary>Sticky Header Components</summary>
 
@@ -423,5 +420,18 @@ Child-headers are:
 -   HeaderChildSearch (can have breadcrumb too)
 -   HeaderChildMenu (can have a button too)
 -   HeaderChildDates
+
+</details>
+
+---
+
+## Location and Hours Listing Page
+
+<details><summary>Location and Hours Listing page Components</summary>
+
+-   
+-   
+-   
+-   
 
 </details>
