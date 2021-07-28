@@ -64,7 +64,9 @@ TODO List of needed components for this website.
 
 </details>
 
-## Home
+## Home page
+
+<details><summary>Home page Components</summary>
 
 -   [x] SectionCards
 
@@ -127,6 +129,8 @@ TODO List of needed components for this website.
 
 ## Search
 
+<details><summary>Search Components</summary>
+
 -   [x] SearchHome
 
     -   tabs: [{title, isActive}]
@@ -182,11 +186,11 @@ example:
 
 Mobile nav/menus combine the Primary and Secondary navs
 
-hard code menu items using data()
+hard code menu items using `data()`
 
 -   [ ] MobileNav
 
-```
+```js
 data() {
     primary: [{text, url, target}] ,
     secondary: [{text, url, target}] ,
@@ -194,6 +198,8 @@ data() {
 ```
 
 ## Exhibits & Upcoming Events Index Page
+
+<details><summary>Exhibits & Upcoming Events Index page Components</summary>
 
 -   [x] BlockTeaserMeta (All of the text for all of the other BlockTeaser components)
 
@@ -248,6 +254,8 @@ data() {
     -   previousTo
 
 ## Exhibits Detail Long Form Page
+
+<details><summary>Exhibits Detail Long Form page Components</summary>
 
 -   [ ] update BannerFeatured (path=/story/banner-featured--default)
 
@@ -321,6 +329,8 @@ data() {
 
 note: 2 sizes full width & half page
 
+---
+
 ## Article Detail Page
 
 According to the data model, `Articles` will be used in "A blog post or other timely story from the UCLA library"
@@ -329,17 +339,37 @@ According to the data model, `Articles` will be used in "A blog post or other ti
 
 We can look at those designs and focus on making component request issues for the relevant components
 
+<details><summary>Article Detail page Components</summary>
+
+components here
+
+</details>
+
+---
+
 # Staff Directory Listing Page
+
+<details><summary>Staff Directory Listing page Components</summary>
 
 -   BlockStaffMeta
 -   BlockStaffList
 -   SectionStaffList
 
+</details>
+
+---
+
 # Staff Directory Detail
+
+<details><summary>Staff Directory Detail page Components</summary>
 
 -   BlockStaffProfile
 
-# Gallery variants
+</details>
+
+# Gallery Variants
+
+<details><summary>Gallery Components</summary>
 
 -   GalleryPreview
 -   BlockGallery
@@ -353,7 +383,13 @@ We can look at those designs and focus on making component request issues for th
 -   PlayerVideo
 -   PlayerAudio
 
+</details>
+
+---
+
 # Sticky Header
+
+<details><summary>Sticky Header Components</summary>
 
 Parent component is <sticky-header>.
 
@@ -363,3 +399,5 @@ Child-headers are:
 -   HeaderChildSearch (can have breadcrumb too)
 -   HeaderChildMenu (can have a button too)
 -   HeaderChildDates
+
+</details>
