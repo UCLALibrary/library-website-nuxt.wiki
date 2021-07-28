@@ -623,3 +623,141 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
     - Button to library detail page
         - For affiliate libraries, this is an external link to the actual site
 </details>
+
+---
+
+# Get Help with, All Services and Resources Listing page (General Template)
+<details>
+<summary>Notes</summary>
+https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A38064
+
+<summary>Components</summary>
+
+-   [ ] BlockCardHorizontal // This has the same props as the BlockCardVertical
+    -   iconName: String
+    -   title
+    -   text
+    -   to
+
+-   [ ] LoadMore
+    -   svg plus icon
+    -   lazy loading url or will it emit event?
+
+-   [ ] CTABlockcontentwidth // This is the FlexiblePageBlock
+
+</details>
+
+---
+
+## About us (Landing Page) / Support Us (Landing Page)
+
+<details>
+<summary>Notes</summary>
+https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A29498
+
+<summary>Components</summary>
+
+-  [ ] LandingBanner
+    -   Title
+    -   Description
+    -   full circle molecule
+    -   HeadingArrow component
+
+-   [ ] ImapactNumbersCarousel // this is a Flexible Page Block
+    https://airtable.com/tblbfuBMzyHtLCYKY/viwqexZxA0x4tVEt9?blocks=show
+
+    -   heading
+    -   items []
+
+-   [ ] SimpleCardGrid // This is a Flexible Page Block
+    https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recWJ9YUJkBFXq6PV/fldSewQYeFhJd0ejr/attpkhJCdD9hRpDZN?blocks=show
+
+    This a 3 X 3 grid on the about us page and a 2 by 3 grid on Support us?
+
+    -   heading
+    -   items [{...SimpleCard},{...SimpleCard}...]
+    
+-   [ ] SimpleCard
+    -   title
+    -   short description
+    -   Svg small right arrow
+
+-   [x] ButtonMore 
+
+-   [ ] ImageWithTextOverlay// This is a Flexible Page Block
+    Use to display an image side by side with text, and an optional button/link to another page
+    https://airtable.com/tblbfuBMzyHtLCYKY/viwqexZxA0x4tVEt9?blocks=show
+
+-   [ ] SectionImageWithTextOverlay
+    -   items [{...ImageWithTextOverlay},{...ImageWithTextOverlay},...]
+
+</details>
+
+---
+
+## Endowment General Page
+
+<details>
+<summary>Notes</summary>
+https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A29404
+
+<summary>Components</summary>
+-   [x] BannerFeatured
+-   FlexiblePageBlocks
+
+</details>
+
+---
+
+## Get Help With -- Detail Page 
+
+<details>
+<summary>Notes</summary>
+// Is this page used for workshop/resource/services help topics?
+https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A31680
+
+<summary>Components</summary>
+This will use BannerFeatured component if it has a hero image, if not use TextBanner
+-   [ ] TextBanner
+    -   category
+    -   title
+    -   text
+    -   button text
+    -   button url //example reserve url for a Resource https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A31862
+
+-   [ ] SectionEventsList // This is also used on Event Series Detail Page
+    -   items []
+    -   heading
+    -   short description
+
+-   Flexible Page Blocks
+
+-   [x] SectionCard // This is used on home page, on this page it is the associated topics
+
+-   [ ] DownloadCallOut // This is Flexible Page Block
+    https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A32027
+    https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recdCXeJuctGMw2a3/fldSewQYeFhJd0ejr/attHoiJWFElFmSwUb?blocks=show
+    -   title
+    -   text
+    -   button text
+    -   button url
+    -   Image
+
+-  [ ] BlockMedia // Is this a Flexible Page block used by Media Thumbnail
+    https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recfdHVVRtfO6JqKH/fldSewQYeFhJd0ejr/att1F5YXvg9OFqLxn?blocks=show
+    https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A32027
+
+    -   title
+    -   description
+    -   button label
+    -   button url
+    -   Image
+    -   what does the play button on the image do?
+
+-   [ ] SectionBlockMedia
+    - items [{...BlockMedia},{}]
+
+-   [ ] CTABlockcontentwidth // This is the FlexiblePageBlock
+    https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A32202
+
+</details>
