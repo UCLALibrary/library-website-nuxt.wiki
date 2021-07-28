@@ -481,7 +481,7 @@ This uses the BannerFeatured component
 
 ## Event Detail Page
 
-<detail>
+<details>
 <summary>Components</summary>
 
 If Hero Image exists, use BannerFeatured component else SimpleBanner
@@ -507,7 +507,7 @@ If Hero Image exists, use BannerFeatured component else SimpleBanner
     -   Rich Text with Media
     -   etc
 
-</detail>
+</details>
 
 ---
 
