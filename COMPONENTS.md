@@ -432,13 +432,28 @@ Child-headers are:
 
 <details><summary>Location and Hours Listing page Components</summary>
 
-**note:** 
+<details><summary>NOTES</summary>
+
+**notes:**   
+https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/62a9df68
 - When: The User hovers over the card
 - Then: The mark on the map changes color
+
+---
 
 - When: The User scrolls down the page
 - Then: The cards scroll under the stickyHeader
 - And: The map stays in the same place
+
+---
+
+- Lists the Libraries (main and affiliated) in alphabetical order
+
+---
+
+- The Map could use existing map which uses https://leafletjs.com/ or create it specifically for this page
+
+</details>
 
 -   [ ] Header/Searchbar
 
@@ -446,27 +461,15 @@ Child-headers are:
     - title
     - hours
     - description
--   [ ] Map (https://leafletjs.com/)
+-   [ ] Map
 
 </details>
+
+---
 
 ## Location and Hours Listing Page
 
 <details><summary>Location and Hours Listing page Components</summary>
-<details><summary>NOTES</summary>
-**notes:** 
-- When: The User hovers over the card
-- Then: The mark on the map changes color
-
----
-
-- When: The User scrolls down the page
-- Then: The cards scroll under the stickyHeader
-- And: The map stays in the same place
----
-- Lists the Libraries (main and affiliated) in alphabetical order
-
-</details>
 
 -   [ ] Header/Searchbar
 
@@ -474,6 +477,6 @@ Child-headers are:
     - title
     - hours
     - description
--   [ ] Map (https://leafletjs.com/)
+-   [ ] Map
 
 </details>
