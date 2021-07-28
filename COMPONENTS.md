@@ -549,44 +549,6 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 ---
 
-## Location and Hours Listing Page
-
-<details><summary>Components</summary>
-
--   [ ] Header/Searchbar
-
--   [ ] Cards
-    - title
-    - hours
-    - description
--   [ ] Map
-
-</details>
-
-<details><summary>Notes</summary>
- 
-https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/62a9df68
-- When: The User hovers over the card
-- Then: The mark on the map changes color
-
----
-
-- When: The User scrolls down the page
-- Then: The cards scroll under the stickyHeader
-- And: The map stays in the same place
-
----
-
-- Lists the Libraries (main and affiliated) in alphabetical order
-
----
-
-- The Map could use existing map which uses https://leafletjs.com/ or create it specifically for this page
-
-</details>
-
----
-
 ## Location Interstitial Detail Page
 
 <details><summary>Components</summary>
