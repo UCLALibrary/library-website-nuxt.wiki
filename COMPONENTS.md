@@ -363,7 +363,7 @@ According to the data model, `Articles` will be used in "A blog post or other ti
 
 We can look at those designs and focus on making component request issues for the relevant components
 
-components here
+-   [ ] components here
 
 </details>
 
@@ -373,9 +373,12 @@ components here
 
 <details><summary>Staff Directory Listing page Components</summary>
 
--   BlockStaffMeta
--   BlockStaffList
--   SectionStaffList
+-   [ ] BlockStaffMeta
+    - 
+-   [ ] BlockStaffList
+    -
+-   [ ] SectionStaffList
+    -
 
 </details>
 
@@ -385,7 +388,7 @@ components here
 
 <details><summary>Staff Directory Detail page Components</summary>
 
--   BlockStaffProfile
+-   [ ] BlockStaffProfile
 
 </details>
 
@@ -395,14 +398,14 @@ components here
 
 <details><summary>Gallery Components</summary>
 
--   GalleryPreview
--   BlockGallery
--   GalleryGrid
--   GalleryItem
--   SectionGallery
--   ModalGallery
--   PlayerVideo
--   PlayerAudio
+-   [ ] GalleryPreview
+-   [ ] BlockGallery
+-   [ ] GalleryGrid
+-   [ ] GalleryItem
+-   [ ] SectionGallery
+-   [ ] ModalGallery
+-   [ ] PlayerVideo
+-   [ ] PlayerAudio
 
 </details>
 
@@ -416,10 +419,10 @@ Parent component is <sticky-header>.
 
 Child-headers are:
 
--   HeaderChildBreadcrumbs (can have social share links)
--   HeaderChildSearch (can have breadcrumb too)
--   HeaderChildMenu (can have a button too)
--   HeaderChildDates
+-   [ ] HeaderChildBreadcrumbs (can have social share links)
+-   [ ] HeaderChildSearch (can have breadcrumb too)
+-   [ ] HeaderChildMenu (can have a button too)
+-   [ ] HeaderChildDates
 
 </details>
 
@@ -429,9 +432,11 @@ Child-headers are:
 
 <details><summary>Location and Hours Listing page Components</summary>
 
--   
--   
--   
--   
+-   [ ] Header/Searchbar
+-   [ ] Cards
+    - title
+    - hours
+    - description
+-   [ ] Map 
 
 </details>
