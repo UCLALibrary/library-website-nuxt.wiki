@@ -583,3 +583,43 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
     - Button to library detail page
         - For affiliate libraries, this is an external link to the actual site
 </details>
+
+---
+
+## Location Detail Page
+
+<details><summary>Components</summary>
+
+-   [ ] BannerFeatured (visit colorway)
+    -   image (optional)
+    -   title
+-   [ ] LongCard
+    - image
+    - arrowsvg
+    - title
+    - description
+    - links ()
+    - hours
+    - amenities
+    - button (links to real Location Detail page)
+-   [ ] Map
+-   [ ] StickyNav with Breadcrumbs
+
+</details>
+
+<details><summary>Notes</summary>
+
+- /locations
+- CMS - Craft
+- Users can go back to the list with a arrow shaped link at top left of the card
+- Optional
+    - Library photo
+    - Browse spaces link - (associated spaces)
+    - Amenities
+- Required
+    - Description
+    - Get directions/contact us link
+    - Hours
+    - Button to library detail page
+        - For affiliate libraries, this is an external link to the actual site
+</details>
