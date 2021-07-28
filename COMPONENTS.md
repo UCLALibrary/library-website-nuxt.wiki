@@ -127,7 +127,10 @@ TODO List of needed components for this website.
     -   to
     -   theme
 
+</details>
+
 ## Search
+-   **note**: each page will have its own list of filters available - from craft - content-types
 
 <details><summary>Search Components</summary>
 
@@ -180,7 +183,7 @@ example:
     ]
 ```
 
--   **note**: each page will have its own list of filters available - from craft - content-types
+</details>
 
 ## Mobile Versions
 
@@ -252,6 +255,8 @@ data() {
 -   [ ] SectionPagination
     -   nextTo
     -   previousTo
+
+</details>
 
 ## Exhibits Detail Long Form Page
 
@@ -328,6 +333,8 @@ data() {
     -   Uses BlockGalleryList component
 
 note: 2 sizes full width & half page
+
+</details>
 
 ---
 
