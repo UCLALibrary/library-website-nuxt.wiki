@@ -436,6 +436,38 @@ Child-headers are:
 - When: The User hovers over the card
 - Then: The mark on the map changes color
 
+- When: The User scrolls down the page
+- Then: The cards scroll under the stickyHeader
+- And: The map stays in the same place
+
+-   [ ] Header/Searchbar
+
+-   [ ] Cards
+    - title
+    - hours
+    - description
+-   [ ] Map (https://leafletjs.com/)
+
+</details>
+
+## Location and Hours Listing Page
+
+<details><summary>Location and Hours Listing page Components</summary>
+<details><summary>NOTES</summary>
+**notes:** 
+- When: The User hovers over the card
+- Then: The mark on the map changes color
+
+---
+
+- When: The User scrolls down the page
+- Then: The cards scroll under the stickyHeader
+- And: The map stays in the same place
+---
+- Lists the Libraries (main and affiliated) in alphabetical order
+
+</details>
+
 -   [ ] Header/Searchbar
 
 -   [ ] Cards
