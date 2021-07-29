@@ -790,7 +790,7 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
 
 ## Help Topic Landing Page
 
-<details><summary>component</summary>
+<details><summary>Component</summary>
 route /help
 
 -  [ ] BlockInfo
