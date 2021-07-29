@@ -660,39 +660,40 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
 </details>
 <details><summary>Components</summary>
 
--  [ ] LandingBanner
+-  [ ] BannerLanding
     -   Title
-    -   Description
+    -   text
     -   full circle molecule
     -   HeadingArrow component
 
--   [ ] ImapactNumbersCarousel // this is a Flexible Page Block
+-   [ ] CarouselImapact // this is a Flexible Page Block
     https://airtable.com/tblbfuBMzyHtLCYKY/viwqexZxA0x4tVEt9?blocks=show
 
-    -   heading
-    -   items []
+    -   title // optional
+    -   items [{stat,text,image},{}]
+    -   svg for prev next icons, 3 dots icons, use transition for filling the dots when on that image
 
--   [ ] SimpleCardGrid // This is a Flexible Page Block
-    https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recWJ9YUJkBFXq6PV/fldSewQYeFhJd0ejr/attpkhJCdD9hRpDZN?blocks=show
 
-    This a 3 X 3 grid on the about us page and a 2 by 3 grid on Support us?
-
-    -   heading
-    -   items [{...SimpleCard},{...SimpleCard}...]
+-   [ ] SectionResourceList // see help topics landing page
     
--   [ ] SimpleCard
-    -   title
-    -   short description
-    -   Svg small right arrow
+-   [ ] BlockResource
 
 -   [x] ButtonMore 
 
--   [ ] ImageWithTextOverlay// This is a Flexible Page Block
+-   [ ] BlockOffset // ImageWithTextOverlay// This is a Flexible Page Block
     Use to display an image side by side with text, and an optional button/link to another page
+    
     https://airtable.com/tblbfuBMzyHtLCYKY/viwqexZxA0x4tVEt9?blocks=show
-
--   [ ] SectionImageWithTextOverlay
-    -   items [{...ImageWithTextOverlay},{...ImageWithTextOverlay},...]
+    
+    -  title
+    -  text
+    -  buttonText
+    -  buttonUrl
+    -  Image
+    
+-   [ ] SectionOffset
+    -   items []
+    -   every second child change the flexorder of the image and text
 
 </details>
 
