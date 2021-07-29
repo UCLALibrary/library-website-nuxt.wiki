@@ -599,7 +599,22 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 -   [ ] BannerFeatured (visit colorway)
   
--   
+-   [ ] BlockSpaces
+    -   title
+    -   hours
+    -   isOnline
+    -   location ? // Ask UX
+    -   buttonText // default 'Reserve'
+    -   buttonUrl
+    -   Use button component with arrow svg.
+    -   Heading arrow svg // this is also used on Staff pages
+
+-   [ ] SectionSpacesList
+https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=7%3A56
+
+    -   title
+    -   text
+    -   items [{...BlockSpaces},{...BlockSpaces}]
 
 -   [ ] StickyNav with Breadcrumbs
 
