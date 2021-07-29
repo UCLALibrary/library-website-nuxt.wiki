@@ -517,11 +517,18 @@ If Hero Image exists, use BannerFeatured component else SimpleBanner
 
 -   [x] Masthead / Secondary
 
--   [ ] Cards
+-   [ ] MapCard
     - title
     - hours
-    - description
+    - times 
+    - text
+    - isOnline // ask UX 
+    
+
 -   [ ] Map
+    -  activeIndex
+    -  items [] // if using leafletjs it will take its shape // others like mapbox or GoogleMaps
+    -  for scrolling, put the cards in container, cal(100vh-headerheght) then add overflow y to auto , this is for card list
 
 </details>
 
@@ -591,18 +598,9 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 <details><summary>Components</summary>
 
 -   [ ] BannerFeatured (visit colorway)
-    -   image (optional)
-    -   title
--   [ ] LongCard
-    - image
-    - arrowsvg
-    - title
-    - description
-    - links ()
-    - hours
-    - amenities
-    - button (links to real Location Detail page)
--   [ ] Map
+  
+-   
+
 -   [ ] StickyNav with Breadcrumbs
 
 </details>
