@@ -721,30 +721,51 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
 
 <summary>Components</summary>
 This will use BannerFeatured component if it has a hero image, if not use TextBanner
--   [ ] TextBanner
-    -   category
+
+-   [ ] BannerText
+    -   breadcrumb
     -   title
     -   text
     -   button text
-    -   button url //example reserve url for a Resource https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A31862
+    -   button url //example reserve url for a Resource Use Smart Link component
+    -   dates
+    -   times
+    -   location
+    -   isOnline
+    -   theme // default white , will be blue on other pages
 
--   [ ] SectionEventsList // This is also used on Event Series Detail Page
+https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A31862
+
+-   [ ] SectionResourceList // This is also used on Event Series Detail Page
     -   items []
     -   heading
     -   short description
 
+-   [ ] BlockResource
+    -   title
+    -   uses RichText
+    -   Image
+    -   mediaType
+    -   button label
+    -   button url
+
+
 -   Flexible Page Blocks
+    -  [ ] RichText
+       -   html
+       -   
+    
 
 -   [x] SectionCard // This is used on home page, on this page it is the associated topics
 
--   [ ] DownloadCallOut // This is Flexible Page Block
+-   [ ] SectionDownloadCallOut // This is Flexible Page Block
     https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A32027
-    https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recdCXeJuctGMw2a3/fldSewQYeFhJd0ejr/attHoiJWFElFmSwUb?blocks=show
     -   title
     -   text
-    -   button text
-    -   button url
-    -   Image
+    -   buttonText
+    -   buttonUrl
+     
+  https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recdCXeJuctGMw2a3/fldSewQYeFhJd0ejr/attHoiJWFElFmSwUb?blocks=show
 
 -  [ ] BlockMedia // Is this a Flexible Page block used by Media Thumbnail
     https://airtable.com/tblFpvWgv6MuMbClH/viwDcIDo9xJKefFzR/recfdHVVRtfO6JqKH/fldSewQYeFhJd0ejr/att1F5YXvg9OFqLxn?blocks=show
@@ -764,3 +785,34 @@ This will use BannerFeatured component if it has a hero image, if not use TextBa
     https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Facing)-Final?node-id=887%3A32202
 
 </details>
+
+---
+
+## Help Topic Landing Page
+
+/help
+
+-  [ ] BlockInfo
+ -  category
+ -  description
+ -  to (if contains ucla.edu its internal)
+ -  title
+ -  svg for right arrow small , use different arrow pointing slight upright for external urls
+ 
+-  [ ] SectionInfoGrid
+   By default, each card is 33%
+   if we have even items last two will be 50%
+   if odd keep 33%
+
+-  [ ] BlockQuestion
+   -   title
+   -   richtext component
+   -   +/- svg icon
+   -   the title font changes when the answer is visible 
+
+-   [ ] SectionQuestions
+    -  title
+    -  items []
+    https://css-tricks.com/using-css-transitions-auto-dimensions/#technique-1-max-height
+
+ 
