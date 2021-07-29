@@ -790,7 +790,8 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
 
 ## Help Topic Landing Page
 
-/help
+<details><summary>component</summary>
+route /help
 
 -  [ ] BlockInfo
  -  category
@@ -815,4 +816,4 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
     -  items []
     https://css-tricks.com/using-css-transitions-auto-dimensions/#technique-1-max-height
 
- 
+</details> 
