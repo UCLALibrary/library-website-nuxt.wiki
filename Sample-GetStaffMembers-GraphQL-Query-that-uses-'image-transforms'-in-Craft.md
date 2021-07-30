@@ -34,3 +34,5 @@ query GetStaffMembers {
   }
 }
 ```
+
+All the image transforms are defined here: https://test-craft.library.ucla.edu/admin/settings/assets/transforms
