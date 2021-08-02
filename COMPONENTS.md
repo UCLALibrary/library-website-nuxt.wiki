@@ -418,7 +418,7 @@ We can look at those designs and focus on making component request issues for th
 
 ---
 
-## Sticky Header
+## HeaderSticky
 
 <details><summary>Sticky Header Components</summary>
 
