@@ -420,9 +420,9 @@ We can look at those designs and focus on making component request issues for th
 
 ## HeaderSticky
 
-<details><summary>Sticky Header Components</summary>
+<details><summary>HeaderSticky Components</summary>
 
-Parent component is <sticky-header>.
+Parent component is <header-sticky>.
 
 Child-headers are:
 
