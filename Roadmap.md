@@ -94,10 +94,10 @@ Finished home page with mock data!
 
 * Attendees: Entire team. Got FlexibleBlocks working. Got HeaderSticky working.
 
-## ⬜ Week 13: Code reviews & Site Assembly 
+## ✅ Week 13: Code reviews & Site Assembly 
 
 * An extra day as Drew had skipped a week early for Webby award work.
 
-## ⬜ Week 14: Code reviews & Site Assembly 
+## ✅ Week 14: Code reviews & Site Assembly 
 
 * A bonus day to use up all remaining 1 hour chunks from previous weeks. 6 hours if we stayed on plan.
