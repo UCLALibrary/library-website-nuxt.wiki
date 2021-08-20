@@ -35,4 +35,36 @@ query GetStaffMembers {
 }
 ```
 
+**Result**:
+
+```json
+{
+  "id": "486",
+  "nameFirst": "Casey",
+  "nameLast": "Grzecka",
+  "email": "c@sey.gr",
+  "department": [
+    {
+      "id": "504",
+      "title": "Digital Initiatives and Information Technology (DIIT)"
+    }
+  ],
+  "staffMemberImage": [
+    {
+      "id": "882",
+      "staffMemberImageTitle": null,
+      "staffMemberImageAltText": "Casey's World",
+      "staffMemberImage": [
+    {
+      "urlSmall": "https://test-craft.library.ucla.edu/assets/images/_small/ISS002-E-7377_1024c.jpeg",
+      "urlMedium": "https://test-craft.library.ucla.edu/assets/images/_medium/ISS002-E-7377_1024c.jpeg",
+      "urlLarge": "https://test-craft.library.ucla.edu/assets/images/_large/ISS002-E-7377_1024c.jpeg",
+      "filename": "ISS002-E-7377_1024c.jpeg",
+      "id": "286",
+      "path": "images/ISS002-E-7377_1024c.jpeg"
+    }
+  ]
+}
+```
+
 All the image transforms are defined here: https://test-craft.library.ucla.edu/admin/settings/assets/transforms
