@@ -597,7 +597,13 @@ https://dl.airtable.com/.attachmentThumbnails/0f92c171a117104eb6286207019ceabe/6
 
 <details><summary>Components</summary>
 
--   [ ] BannerFeatured (visit colorway)
+-   [ ] BannerHeader (visit colorway)
+-   [ ] BlockHours
+    
+-   [ ] BlockCampusMap
+    -   iframe 
+-   [ ] BlockContactLocation
+-   [ ] SimpleCards
   
 -   [ ] BlockSpaces
     -   title
@@ -615,7 +621,8 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
     -   title
     -   text
     -   items [{...BlockSpaces},{...BlockSpaces}]
-
+-   [ ] BlockAbout
+    - richtext text                                           
 -   [ ] StickyNav with Breadcrumbs
 
 </details>
@@ -624,6 +631,7 @@ https://www.figma.com/file/ZT2qWKTlOxfhr1QUS2rFPL/UI-Pattern-Library-(Client-Fac
 
 - /locations
 - CMS - Craft
+- spaces/hours will be pulled from LibCal using API
 - Users can go back to the list with a arrow shaped link at top left of the card
 - Optional
     - Library photo
