@@ -26,6 +26,7 @@ A list of all the components that need to be made for the site
 
 ## Useful tools
 
+1. [How To Install NVM on macOS with Homebrew](https://tecadmin.net/install-nvm-macos-with-homebrew/)
 1. [Flexy Boxes](https://the-echoplex.net/flexyboxes/)
 1. [Clippy Path](https://bennettfeely.com/clippy/)
 1. [Demystifing Nth-Child in CSS](http://www.nealgrosskopf.com/tech/resources/80/)
