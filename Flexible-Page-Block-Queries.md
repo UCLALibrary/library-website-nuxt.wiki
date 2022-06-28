@@ -1,3 +1,8 @@
+Paste into https://test-craft.library.ucla.edu/admin/graphiql
+
+It returns: https://github.com/UCLALibrary/library-website-nuxt/wiki/Article-Page-Query-Return
+
+
 ```js
 query ArticleNewsDetail {
   entry(section: "article", slug: "turtles") {
@@ -70,9 +75,43 @@ query ArticleNewsDetail {
       allFpb {
         ... on allFpb_associatedTopicCards_BlockType {
           id
-          title
-          uri
-          typeHandle
+          title: titleGeneral
+          summary: plainText
+          associatedTopicsFlexiblePageBlock {
+            ... on associatedTopicsFlexiblePageBlock_associatedTopics_BlockType {
+              typeHandle
+              topics {
+                title
+                ... on externalResource_externalResource_Entry {
+                  title
+                  summary
+                  uri
+                  url
+                }
+                ... on generalContentPage_generalContentPage_Entry {
+                  title
+                  summary
+                  uri
+                }
+                ... on helpTopic_helpTopic_Entry {
+                  title
+                  summary
+                  uri
+                }
+                ... on serviceOrResource_serviceOrResource_Entry {
+                  title
+                  summary
+                  uri
+                  url
+                }
+                ... on workshopOrEventSeries_workshopOrEventSeries_Entry {
+                  title
+                  summary
+                  uri
+                }
+              }
+            }
+          }
         }
         ... on allFpb_bannerFeatured_BlockType {
           id
@@ -102,13 +141,25 @@ query ArticleNewsDetail {
                 prev {
                   title
                   uri
+                  author {
+                    fullName
+                  }
                 }
                 next {
                   uri
+                  title
                 }
+                author {
+                  fullName
+                }
+              }
+              cardTitle
+              image {
+                id
               }
             }
           }
+          slug
         }
         ... on allFpb_form_BlockType {
           id
@@ -122,46 +173,56 @@ query ArticleNewsDetail {
         ... on allFpb_highlight_BlockType {
           id
           typeHandle
-          uri
-          status
-          title
           highlight {
             ... on highlight_highlight_BlockType {
               id
-              uri
-              typeHandle
               title
-              summary
+              to: uri
+              prompt: buttonText
+              text: summary
               location {
                 title
                 uri
+                ... on workshopOrEventSeries_workshopOrEventSeries_Entry {
+                  id
+                  title
+                  summary
+                  author {
+                    fullName
+                  }
+                }
+                ... on event_event_Entry {
+                  id
+                  title
+                  uri
+                }
               }
               image {
-                id
+                ...Image
               }
               dateOrAuthor
               articleEventOrExhibit {
                 title
+                uri
+                author {
+                  dateCreated
+                  fullName
+                }
               }
             }
           }
         }
         ... on allFpb_impactNumbersCarousel_BlockType {
           id
-          uri
           typeHandle
-          title
-          status
           impactNumbersCarousel {
             ... on impactNumbersCarousel_impactNumbersCarousel_BlockType {
-              id
-              uri
-              title
-              impactNumber
-              impactText
-              typeHandle
-              summary
-              dateCreated
+              largeText: impactNumber
+              mediumText: impactText
+              smallDescriptor: summary
+              image {
+                ...Image
+              }
             }
           }
         }
