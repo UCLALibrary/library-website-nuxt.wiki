@@ -2,6 +2,25 @@ Paste into https://test-craft.library.ucla.edu/admin/graphiql
 
 It returns: https://github.com/UCLALibrary/library-website-nuxt/wiki/Article-Page-Query-Return
 
+---
+
+This has the correct return for: `Flexible/BlockAssociatedTopicCardsFragment.gql`
+
+This has the correct return for: `Flexible/BlockImpactNumbersCarouselFragment.gql`
+
+The return for this is working in the Craft graphiql but then is not working on the page. `Flexible/BlockHighlightFragment.gql`
+
+(There may be some tweaking but they are pretty close.)
+
+The stories are are not using the data as it really exists.
+
+### None of these are currently showing up on the page.
++ `Flexible/BlockAssociatedTopicCardsFragment.gql`
++ `Flexible/BlockImpactNumbersCarouselFragment.gql`
++ `Flexible/BlockHighlightFragment.gql`
+
+---
+
 
 ```js
 query ArticleNewsDetail {
