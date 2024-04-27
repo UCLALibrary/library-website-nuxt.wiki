@@ -5,10 +5,14 @@ It returns:
 query ArticleNewsDetail {
   entry(section: "article", slug: "turtles") {
     ... on article_article_Entry {
+      postDate
       id
-      articleType
+      slug
+      uri
+      sectionHandle
       title
       text: summary
+      externalResourceUrl
       dateCreated
       heroImage {
         ... on heroImage_heroImage_BlockType {
@@ -23,13 +27,17 @@ query ArticleNewsDetail {
         title
         uri
       }
-      byline: staffMember {
-        id
-        ... on staffMember_staffMember_Entry {
-          id
-          nameFirst
-          nameLast
-          fullName
+      contributors {
+        ... on contributors_staffMember_BlockType {
+          byline
+          staffMember {
+            title
+            to: slug
+          }
+        }
+        ... on contributors_externalContributor_BlockType {
+          byline
+          title: contributor
         }
       }
       locations: associatedLocations {
@@ -73,148 +81,269 @@ query ArticleNewsDetail {
       allFpb {
         ... on allFpb_associatedTopicCards_BlockType {
           id
-          title: titleGeneral
-          summary: plainText
+          typeHandle
+          sectionTitle: titleGeneral
+          sectionSummary: summary
           associatedTopicsFlexiblePageBlock {
             ... on associatedTopicsFlexiblePageBlock_associatedTopics_BlockType {
-              typeHandle
+              id
               topics {
                 title
-                ... on externalResource_externalResource_Entry {
-                  title
-                  summary
-                  uri
-                  url
-                }
-                ... on generalContentPage_generalContentPage_Entry {
-                  title
-                  summary
-                  uri
-                }
-                ... on helpTopic_helpTopic_Entry {
-                  title
-                  summary
-                  uri
-                }
-                ... on serviceOrResource_serviceOrResource_Entry {
-                  title
-                  summary
-                  uri
-                  url
-                }
-                ... on workshopOrEventSeries_workshopOrEventSeries_Entry {
-                  title
-                  summary
-                  uri
-                }
+                typeHandle
+                externalResourceUrl
+                uri
+                text: summary
+                uri
               }
             }
           }
         }
         ... on allFpb_bannerFeatured_BlockType {
           id
-          title
           typeHandle
-          uri
-          status
+          sectionTitle: titleGeneral
+          content: bannerFeatured {
+            ... on bannerFeatured_internalContent_BlockType {
+              id
+              contentLink {
+                contentType: sectionHandle
+                title
+                to: uri
+                summary
+                eventDescription
+                projectCategory: format
+                articleCategory: articleCategories {
+                  title
+                }
+                projectByline1: meapProjectTopic {
+                  ... on meapProjectTopics_Category {
+                    id
+                    title
+                  }
+                }
+                startDateWithTime @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                endDateWithTime @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                startDate @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                endDate @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                articleByline1: staffMember {
+                  id
+                  slug
+                  uri
+                  url
+                  title
+                }
+                articleByline2: postDate
+                articleLocations: associatedLocations {
+                  id
+                  title
+                  to: uri
+                }
+                projectLocations: region {
+                  ... on meapProjectRegion_Category {
+                    id
+                    title
+                  }
+                }
+                heroImage {
+                  ... on heroImage_heroImage_BlockType {
+                    image {
+                      ...Image
+                    }
+                  }
+                }
+              }
+            }
+            ... on bannerFeatured_externalContent_BlockType {
+              id
+              image {
+                ...Image
+              }
+              title: titleGeneral
+              summary
+              alignment
+              byline1
+              byline2
+              to: buttonUrl
+              category
+              contentType
+            }
+          }
         }
         ... on allFpb_cardWithImage_BlockType {
           id
-          title
           typeHandle
-          uri
+          sectionTitle: titleGeneral
+          sectionSummary: summary
           cardWithImage {
-            ... on cardWithImage_cardWithImage_BlockType {
+            id
+            ... on cardWithImage_internalContent_BlockType {
               id
-              uri
-              summary
-              title
               typeHandle
-              dateOrAuthor
-              dateCreated
-              articleEventOrExhibit {
+              contentLink {
+                id
+                contentType: sectionHandle
+                to: uri
                 title
-                uri
-                typeHandle
-                prev {
+                text: summary
+                eventDescription
+                projectCategory: format
+                articleCategory: articleCategories {
                   title
-                  uri
-                  author {
-                    fullName
+                }
+                projectByline1: meapProjectTopic {
+                  ... on meapProjectTopics_Category {
+                    id
+                    title
                   }
                 }
-                next {
-                  uri
+                articleByline1: staffMember {
+                  id
+                  to: uri
                   title
                 }
-                author {
-                  fullName
+                articleByline2: postDate
+                ongoing
+                startDateWithTime @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                endDateWithTime @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                startDate @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                endDate @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                eventType {
+                  ... on eventType_Category {
+                    id
+                    title
+                  }
+                }
+                associatedLocations {
+                  id
+                  title
+                  to: uri
+                }
+                projectLocations: region {
+                  ... on meapProjectRegion_Category {
+                    id
+                    title
+                  }
+                }
+                heroImage {
+                  ... on heroImage_heroImage_BlockType {
+                    id
+                    image {
+                      ...Image
+                    }
+                    altText
+                  }
                 }
               }
-              cardTitle
+            }
+            ... on cardWithImage_externalContent_BlockType {
+              id
+              typeHandle
+              title: titleGeneral
               image {
-                id
+                ...Image
               }
+              byline1
+              byline2
+              category
+              text: summary
+              to: externalLink
             }
           }
-          slug
         }
         ... on allFpb_form_BlockType {
           id
-          slug
-          title
           form
-          dateCreated
-          uri
           typeHandle
+          sectionTitle: titleGeneral
+          sectionSummary: summary
         }
         ... on allFpb_highlight_BlockType {
           id
           typeHandle
+          sectionTitle: titleGeneral
+          sectionSummary: summary
           highlight {
-            ... on highlight_highlight_BlockType {
+            ... on highlight_internalContent_BlockType {
               id
-              title
-              to: uri
-              prompt: buttonText
-              text: summary
-              location {
+              typeHandle
+              contentLink {
+                id
+                contentType: sectionHandle
+                to: uri
                 title
-                uri
-                ... on workshopOrEventSeries_workshopOrEventSeries_Entry {
-                  id
+                text: summary
+                eventDescription
+                projectCategory: format
+                articleCategory: articleCategories {
                   title
-                  summary
-                  author {
-                    fullName
+                }
+                projectByline1: meapProjectTopic {
+                  ... on meapProjectTopics_Category {
+                    id
+                    title
                   }
                 }
-                ... on event_event_Entry {
+                articleByline1: staffMember {
+                  id
+                  to: uri
+                  title
+                }
+                articleByline2: postDate
+                ongoing
+                startDateWithTime @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                endDateWithTime @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                startDate @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                endDate @formatDateTime(format: "Y-m-d\\TH:i", timezone: "America/Los_Angeles")
+                eventType {
+                  ... on eventType_Category {
+                    id
+                    title
+                  }
+                }
+                associatedLocations {
                   id
                   title
-                  uri
+                  to: uri
+                }
+                projectLocations: region {
+                  ... on meapProjectRegion_Category {
+                    id
+                    title
+                  }
+                }
+                heroImage {
+                  ... on heroImage_heroImage_BlockType {
+                    id
+                    image {
+                      ...Image
+                    }
+                    altText
+                  }
                 }
               }
+            }
+            ... on highlight_externalContent_BlockType {
+              id
+              typeHandle
+              title: titleGeneral
               image {
                 ...Image
               }
-              dateOrAuthor
-              articleEventOrExhibit {
-                title
-                uri
-                author {
-                  dateCreated
-                  fullName
-                }
-              }
+              byline1
+              byline2
+              category
+              text: summary
+              to: externalLink
             }
           }
         }
         ... on allFpb_impactNumbersCarousel_BlockType {
           id
           typeHandle
-          impactNumbersCarousel {
+          sectionTitle: titleGeneral
+          blocks: impactNumbersCarousel {
             ... on impactNumbersCarousel_impactNumbersCarousel_BlockType {
+              id
               largeText: impactNumber
               mediumText: impactText
               smallDescriptor: summary
@@ -225,87 +354,143 @@ query ArticleNewsDetail {
           }
         }
         ... on allFpb_mediaGallery_BlockType {
-          uri
-          title
-          typeHandle
-          status
-          summary
+          dataId: id
+          sectionTitle: titleGeneral
+          sectionSummary: summary
+          mediaGallery {
+            dataId: id
+            captionTitle: captionHeading
+            captionText: caption
+            altText
+            sortOrder
+            ... on mediaGallery_image_BlockType {
+              item: imageFile {
+                ...MediaAsset
+              }
+            }
+            ... on mediaGallery_audio_BlockType {
+              item: audioFile {
+                ...MediaAsset
+              }
+              embedCode: audioEmbedCode
+              coverImage {
+                ...MediaAsset
+              }
+            }
+            ... on mediaGallery_video_BlockType {
+              item: videoFile {
+                ...MediaAsset
+              }
+              embedCode: embedCode
+              coverImage {
+                ...MediaAsset
+              }
+            }
+          }
         }
         ... on allFpb_mediaWithText_BlockType {
-          id
-          dateCreated
-          title
+          dataId: id
           typeHandle
-          uri
-          status
-          summary
+          sectionTitle: titleGeneral
+          sectionSummary: summary
+          mediaWithText {
+            ... on mediaWithText_mediaEmbed_BlockType {
+              titleLink: titleEmbed
+              description
+              coverImage {
+                ...MediaAsset
+              }
+              buttonText
+              buttonUrl
+              embedCode
+              typeMedia
+            }
+            ... on mediaWithText_mediaUpload_BlockType {
+              titleUpload
+              description
+              buttonText
+              buttonUrl
+              coverImage {
+                ...MediaAsset
+              }
+              item: upload {
+                ...MediaAsset
+              }
+              typeMedia
+            }
+          }
         }
         ... on allFpb_pullQuote_BlockType {
           id
-          uri
           typeHandle
-          slug
-          status
-          title
-          language
           pullQuote {
             ... on pullQuote_pullQuote_BlockType {
-              id
+              text
+              attribution
             }
           }
         }
         ... on allFpb_richText_BlockType {
-          id
-          uri
-          typeHandle
-          title
           richText
+          typeHandle
+          sectionTitle: titleGeneral
         }
         ... on allFpb_simpleCards_BlockType {
           id
-          dateCreated
-          uri
           typeHandle
-          simpleCards {
+          sectionTitle: titleGeneral
+          sectionSummary: summary
+          cards: simpleCards {
             ... on simpleCards_internalServiceOrResource_BlockType {
               id
-              title
               typeHandle
-              uri
-              dateCreated
+              contentLink {
+                id
+                uri
+                slug
+                title
+                summary
+                externalResourceUrl
+              }
             }
             ... on simpleCards_externalServiceOrResource_BlockType {
               id
-              title
-              uri
               typeHandle
-              dateCreated
+              title: titleGeneral
+              summary
+              externalLink
             }
           }
         }
         ... on allFpb_callToAction_BlockType {
           id
-          uri
-          title
           typeHandle
           callToAction {
             ... on callToAction_callToAction_BlockType {
               id
-              uri
-              typeHandle
-              title
               titleCta
-              dateCreated
+              summary
+              icon
+              buttonText
+              buttonUrl: buttonLink
+              backgroundColor
             }
           }
         }
-      }
-    }
-    allFpb {
-      ... on allFpb_form_BlockType {
-        id
-        title
-        form
+        ... on allFpb_impactNumberCards_BlockType {
+          id
+          typehandle
+          sectionSummary: summary
+          sectionTitle: titleGeneral
+          impactNumberCards {
+            ... on impactNumberCards_impactNumberCard_BlockType {
+              id
+              title: titleGeneral
+              text: description
+              impactNumber
+            }
+          }
+        }
       }
     }
   }
@@ -320,5 +505,19 @@ fragment Image on AssetInterface {
   alt: title
   focalPoint
 }
+
+fragment MediaAsset on AssetInterface {
+  dataId: id
+  src: url(transform: "fullscreen")
+  srcset(sizes: ["375", "960", "1280", "1920", "2560"])
+  height(transform: "fullscreen")
+  width(transform: "fullscreen")
+  title
+  focalPoint
+  kind
+  type: mimeType
+  alt: altText
+}
+
 ```
 ```
