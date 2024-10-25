@@ -8,7 +8,7 @@ When we want to deploy this site follow these steps
 
 ![Screenshot 2024-10-25 at 10 20 19 AM](https://github.com/user-attachments/assets/7988cf9a-6e12-48d1-84e7-458f09d92a50)
 
-It will look something like this:
+**It will look something like this:**
 ![Screenshot 2024-10-25 at 10 23 40 AM](https://github.com/user-attachments/assets/5bc17501-9483-4cae-b96d-f3ba0a6c39c0)
 
 2. **Click the pencil icon on the right**
@@ -28,7 +28,7 @@ You **do not** have to also do a manual build.
 
 ## Manually Deploying to update the site for an alert or an update to Craft
 
-When you see a message like this in softwaredev-website
+**When you see a message like this in softwaredev-website**
 
 Courtney Hoffner
 Hi Comms needs to push a site update because SRLF had to close unexpectedly. Can one of you help with this?
@@ -38,9 +38,19 @@ Hi Comms needs to push a site update due to the power outage at the Management L
 
 Hi Comms needs to push a site update because there's an event on campus affecting access to Powell.
 
+1. **Click on Actions**
+![Screenshot 2024-10-25 at 11 09 45 AM](https://github.com/user-attachments/assets/33540279-3848-4060-83ec-da26dcba5e0e)
 
-![Screenshot 2024-10-25 at 10 40 22 AM](https://github.com/user-attachments/assets/5f8efee7-208a-40c5-8978
-![Screenshot 2024-10-25 at 10 40 48 AM](https://github.com/user-attachments/assets/1319c09b-9874-4862-b8ee
+
+2. **Click on Manually rebuild and deploy static site**
+![Screenshot 2024-10-25 at 11 07 18 AM](https://github.com/user-attachments/assets/4d7eaae7-d55f-4135-a705-9752e0788a56)
+
+3. Click Run workflow
+![Screenshot 2024-10-25 at 11 03 31 AM](https://github.com/user-attachments/assets/dc59614c-d697-460a-9be6-52fb495a372d)
+
+4. **Find the latest tagged release under** _Use workflow from_
+![Screenshot 2024-10-25 at 11 04 36 AM](https://github.com/user-attachments/assets/849a04d1-88ac-44ff-87b0-e36231865d5d)
+
 ![Screenshot 2024-10-25 at 10 41 23 AM](https://github.com/user-attachments/assets/233443ea-ac8b-4cb9-b606-f59a7d472b67)
 -43a2268a20e3)
 -1379b95cae65)
