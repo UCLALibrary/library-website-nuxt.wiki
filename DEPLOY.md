@@ -2,7 +2,7 @@
 
 When we want to deploy this site follow these steps
 
-[Deploying from a tagged release](https://github.com/UCLALibrary/library-website-nuxt/wiki/DEPLOY#deploying-from-a-tagged-release) | [Manually Deploying to update the site for an alert or an update to Craft]()
+[Deploying from a tagged release](https://github.com/UCLALibrary/library-website-nuxt/wiki/DEPLOY#deploying-from-a-tagged-release) | [Manually Deploying to update the site for an alert or an update to Craft](https://github.com/UCLALibrary/library-website-nuxt/wiki/DEPLOY#manually-deploying-to-update-the-site-for-an-alert-or-an-update-to-craft)
 ---
 
 
