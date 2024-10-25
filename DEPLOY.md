@@ -11,12 +11,12 @@ When we want to deploy this site follow these steps
 It will look something like this:
 ![Screenshot 2024-10-25 at 10 23 40 AM](https://github.com/user-attachments/assets/5bc17501-9483-4cae-b96d-f3ba0a6c39c0)
 
-2. Click the pencil icon on the right
+2. **Click the pencil icon on the right**
 You will see something like this.
 
 ![Screenshot 2024-10-25 at 10 26 22 AM](https://github.com/user-attachments/assets/902ef577-555a-4b4c-89f1-248188c8bc9e)
 
-3. Click Publish release
+3. **Click Publish release**
 This will
 + deploy a build of the newly published release to production (prod)
 + deploy main to test
