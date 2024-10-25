@@ -1,5 +1,9 @@
 # Deploying the site
 
+When we want to deploy this site follow these steps
+
+## Deploying from a tagged release
+
 **1. Click on +101 releases (whatever the number it is at the time of your proposed release)**
 
 ![Screenshot 2024-10-25 at 10 20 19 AM](https://github.com/user-attachments/assets/7988cf9a-6e12-48d1-84e7-458f09d92a50)
@@ -21,6 +25,8 @@ You **do not** have to also do a manual build.
 ![Screenshot 2024-10-25 at 10 27 11 AM](https://github.com/user-attachments/assets/f87a5c74-6c17-4683-b703-275350d21719)
 
 ---
+
+## Manually Deploying to update the site for an alert or an update to Craft
 
 When you see a message like this in softwaredev-website
 
