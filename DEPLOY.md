@@ -39,16 +39,20 @@ Hi Comms needs to push a site update due to the power outage at the Management L
 Hi Comms needs to push a site update because there's an event on campus affecting access to Powell.
 
 1. **Click on Actions**
-![Screenshot 2024-10-25 at 11 09 45 AM](https://github.com/user-attachments/assets/33540279-3848-4060-83ec-da26dcba5e0e)
+
+![Screenshot 2024-10-25 at 11 11 22 AM](https://github.com/user-attachments/assets/6b10db5d-ba2b-4d2a-ad0f-e783e2a2f0ee)
 
 
 2. **Click on Manually rebuild and deploy static site**
+
 ![Screenshot 2024-10-25 at 11 07 18 AM](https://github.com/user-attachments/assets/4d7eaae7-d55f-4135-a705-9752e0788a56)
 
 3. Click Run workflow
+
 ![Screenshot 2024-10-25 at 11 03 31 AM](https://github.com/user-attachments/assets/dc59614c-d697-460a-9be6-52fb495a372d)
 
 4. **Find the latest tagged release under** _Use workflow from_
+
 ![Screenshot 2024-10-25 at 11 04 36 AM](https://github.com/user-attachments/assets/849a04d1-88ac-44ff-87b0-e36231865d5d)
 
 ![Screenshot 2024-10-25 at 10 41 23 AM](https://github.com/user-attachments/assets/233443ea-ac8b-4cb9-b606-f59a7d472b67)
