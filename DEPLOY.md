@@ -70,8 +70,7 @@ Hi Comms needs to push a site update because there's an event on campus affectin
  
 ---
  
-4. **Find the latest tagged release under __Use workflow from__ **
-
+4. **Find the latest tagged release under _Use workflow from_**
 ![Screenshot 2024-10-25 at 11 04 36 AM](https://github.com/user-attachments/assets/849a04d1-88ac-44ff-87b0-e36231865d5d)
 
   
