@@ -1,6 +1,6 @@
 ## Overview
 
-[DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-DEPLOY) | [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap) | [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process) | []() | []() | []() | []() | []() | []() | []() | []() | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | 
+[DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-DEPLOY) | [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap) | [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process) | [](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-write-a-Component-Request) | []() | []() | []() | []() | []() | []() | []() | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | 
 
 
 ## [Components](https://github.com/UCLALibrary/library-website-nuxt/wiki/COMPONENTS)
