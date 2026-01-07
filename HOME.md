@@ -1,6 +1,6 @@
 ## Overview
 
-| [DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-DEPLOY) | [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap) | [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process) | [](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-write-a-Component-Request) | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | []() | []() | []() | []() | []() | []() | []() | 
+|[DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-DEPLOY) | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | []() | []() | []() | []() | []() | []() | []() | 
 
 
 ---
@@ -18,6 +18,7 @@
 ---
 
 ## Original links while building the site
+| [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap) | [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process) | [How to write a Component Request](https://github.com/UCLALibrary/library-website-nuxt/wiki/How-to-write-a-Component-Request) |
 
 ### [Components](https://github.com/UCLALibrary/library-website-nuxt/wiki/OG-COMPONENT-REQUIREMENTS)
 A list of all the components that need to be made for the site
