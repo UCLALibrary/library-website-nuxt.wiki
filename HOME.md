@@ -1,9 +1,7 @@
 ## Overview
 
-[DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-DEPLOY) | []() | []() | []() | []() | []() | []() | []() | []() | []() | []() | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | 
+[DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-DEPLOY) | [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap) | [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process) | []() | []() | []() | []() | []() | []() | []() | []() | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | 
 
-1. [Roadmap](https://github.com/UCLALibrary/library-website-nuxt/wiki/Roadmap)
-1. [Website Development Process](https://github.com/UCLALibrary/library-website-nuxt/wiki/Website-Development-Process)
 
 ## [Components](https://github.com/UCLALibrary/library-website-nuxt/wiki/COMPONENTS)
 A list of all the components that need to be made for the site
