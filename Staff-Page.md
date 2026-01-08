@@ -4,6 +4,33 @@ Hi @channel looks like the directory is not working again: https://www.library.u
 
 <img width="1115" height="799" alt="Screenshot 2026-01-07 at 10 40 22 AM" src="https://github.com/user-attachments/assets/fcb835b7-1b67-4223-a605-db8775d9631c" />
 
+**Parinita Mulak**
+
+I ran following queries in Kibana console.
+```
+GET _alias/apps-prod-current-library-website
+
+
+POST /_aliases
+{
+  "actions": [
+    {
+      "remove": {
+        "index": "apps-dev-parinita-local-libguides-2026-01-07t21-16-45.827z",
+        "alias": "apps-prod-current-library-website"
+      }
+    },
+    {
+      "remove": {
+        "index": "apps-dev-parinita-local-website-2026-01-07t21-10-21.814z",
+        "alias": "apps-prod-current-library-website"
+      }
+    }
+  ]
+}
+
+```
+
 ---
 
 **Courtney Hoffner**
