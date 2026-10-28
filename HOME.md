@@ -2,6 +2,8 @@
 
 |[DEPLOY](https://github.com/UCLALibrary/library-website-nuxt/wiki/1.-RELEASE--&-DEPLOY) | [Staff-Page](https://github.com/UCLALibrary/library-website-nuxt/wiki/Staff-Page) | [REDIRECTS](https://github.com/UCLALibrary/library-website-nuxt/wiki/REDIRECTS-%E2%80%90-public-_redirects-formatting) | []() | []() | []() | []() | []() | []() | 
 
+Library Status & Alerts is a libguide: https://ucla.libapps.com/libguides/admin_c.php?g=1427138&p=11566572
+
 
 ---
 
